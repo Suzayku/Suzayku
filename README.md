@@ -88,6 +88,7 @@ Feel free to reach out for collaborations or just a friendly chat! 😊
 
 <div align="center">
 
+| 🔗 [Axi Sports App](https://suzayku.github.io/axi-sports-app/) | Sports management application | React, Node.js |
 ### ⭐ If you like my work, don't forget to star some repos!
 
 ![visitor badge](https://visitor-badge.glitch.me/badge?page_id=Suzayku.Suzayku)
